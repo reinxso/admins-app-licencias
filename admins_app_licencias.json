@@ -1,0 +1,11 @@
+{
+  "root": "daniel28u",
+  "usuarios": {
+    "daniel28u": {
+      "vence": null
+    },
+    "Ser_Alejo": {
+      "vence": "2026-09-17"
+    }
+  }
+}
