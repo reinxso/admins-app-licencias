@@ -1,11 +1,13 @@
 {
-  "root": "daniel28u",
+  "creador": "daniel28u",
+  "root": "Ser_Alejo",
+  "vence": "2026-09-17",
   "usuarios": {
     "daniel28u": {
-      "vence": null
+      "hwid": ""
     },
     "Ser_Alejo": {
-      "vence": "2026-09-17"
+      "hwid": ""
     }
   }
 }
